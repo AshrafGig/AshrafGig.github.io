@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ashraf Talukder portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a cybersecurity governance, risk and compliance professional. Visitors read services offered, case studies, a career timeline, certifications and skills, then find contact details. It looks like a crisp Swiss-style poster in white, black and signal red with an interactive framework map around a shield. Also called a personal site, online resume or CV page.">
+<meta name="claude:search" content="A personal portfolio website for a cybersecurity governance, risk and compliance professional. A sticky header shows a monogram and name. Visitors read services offered, case studies, a career timeline, certifications and skills, then find contact details. It looks like a crisp Swiss-style poster in white, black and signal red with an interactive framework map around a shield. Also called a personal site, online resume or CV page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0d0d0d,#f2f2f2);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#d9d9d9,#2c2c2c);--red:light-dark(#e4002b,#ff3355);--panel:light-dark(#f3f3f3,#181818);--deep:#0d0d0d}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
+html{scroll-padding-top:88px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
@@ -25,12 +25,19 @@ p{margin:0 0 12px;max-width:68ch}
 .rule{border-top:6px solid var(--ink)}
 
 /* nav */
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
-nav b{font-stretch:112%;font-weight:800;font-size:18px;white-space:nowrap}
-nav .scroll{display:flex;gap:4px;margin-left:auto}
-nav .scroll a{text-decoration:none;padding:10px 12px;font-weight:600;font-size:15px;border-radius:4px;white-space:nowrap}
-nav .scroll a:hover,nav .scroll a:focus-visible{background:var(--panel)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mono{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:var(--ink);color:var(--bg);font-stretch:115%;font-weight:800;font-size:17px;position:relative}
+.mono::after{content:"";position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2px solid var(--bg)}
+.brand b{display:block;font-stretch:115%;font-weight:800;font-size:clamp(21px,2.2vw,26px);line-height:1.05;white-space:nowrap}
+.brand small{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-top:3px;white-space:nowrap}
+nav .scroll{display:flex;gap:2px;margin-left:auto;align-items:center}
+nav .scroll a{text-decoration:none;padding:10px 12px;font-weight:600;font-size:15px;white-space:nowrap;background:linear-gradient(var(--red),var(--red)) no-repeat 12px calc(100% - 6px)/0 2px;transition:background-size .2s}
+nav .scroll a:hover,nav .scroll a:focus-visible{background-size:calc(100% - 24px) 2px}
+nav .scroll a.hire{margin-left:8px;padding:10px 18px;border-radius:22px;background:var(--red);color:#fff}
+nav .scroll a.hire:hover{filter:brightness(1.08)}
+@media(prefers-reduced-motion:reduce){nav .scroll a{transition:none}}
 .scroll{overflow-x:auto;scrollbar-width:none}.scroll a{flex:none}
 a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 
@@ -56,7 +63,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .cap b{display:block;font-stretch:110%;font-size:17px;margin-bottom:4px}
 .cap span{font-size:15px;color:var(--mute);line-height:1.45}
 @media(prefers-reduced-motion:reduce){.orbit{animation:none}.node,#links line{transition:none}}
-@media(max-width:480px){.node{font-size:13px;padding:0 11px;min-height:40px}}
+@media(max-width:480px){nav .wrap{gap:10px}nav .scroll a.hire{margin-left:0;padding:10px 14px}.brand{gap:10px}.mono{width:40px;height:40px;font-size:15px}.brand small{font-size:12px}.node{font-size:13px;padding:0 11px;min-height:40px}}
 
 /* figures */
 .figs{background:var(--deep);color:#fff}
@@ -112,23 +119,24 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .tags span{padding:4px 10px;background:var(--panel);border-radius:3px;font-size:14px;font-weight:500}
 
 /* contact */
-.contact{background:var(--red);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
-.contact h2{margin-bottom:16px}
-.contact p{font-size:19px}
-.mail{font-stretch:110%;font-weight:800;font-size:clamp(20px,2.6vw,30px);overflow-wrap:anywhere;text-decoration:none;border-bottom:3px solid #fff}
-.copy{margin-top:18px;min-height:44px;padding:0 20px;background:#fff;color:#0d0d0d;border:0;border-radius:4px;font:700 16px Archivo,sans-serif;cursor:pointer}
-footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute)}
+.contact{background:var(--panel);padding-block:clamp(28px,3.5vw,44px);border-top:1px solid var(--line)}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.contact h2{font-size:clamp(22px,2.4vw,28px);margin-bottom:6px}
+.contact p{font-size:15px;color:var(--mute);margin:0}
+.reach{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.mail{font-weight:700;font-size:16px;overflow-wrap:anywhere;text-decoration:none;border-bottom:2px solid var(--red)}
+.copy{min-height:44px;padding:0 18px;background:var(--ink);color:var(--bg);border:0;border-radius:4px;font:700 15px Archivo,sans-serif;cursor:pointer}
+footer{padding:14px max(5vw,16px);font-size:13px;color:var(--mute);background:var(--panel);border-top:1px solid var(--line)}
 
 @media(max-width:900px){
- .hero .wrap,.cs .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap,.cs .wrap{grid-template-columns:minmax(0,1fr)}
   .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
  .svc article:not(:nth-child(3n+1)){padding-left:0;border-left:0}
  .svc article:nth-child(2n){padding-left:24px;border-left:1px solid var(--line)}
  .cg{grid-template-columns:minmax(0,1fr)}
  .figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 0}
  .fig:nth-child(3){border-left:0;padding-left:0}
- nav .scroll{display:none}
+ nav .scroll a:not(.hire){display:none}
 }
 @media(max-width:640px){
  .svc{grid-template-columns:minmax(0,1fr)}
@@ -143,13 +151,13 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute)}
 <body>
 
 <nav aria-label="Sections"><div class="wrap">
- <b>Ashraf Talukder</b>
+ <a class="brand" href="#top"><span class="mono">AT</span><span><b>Ashraf Talukder</b><small>Cybersecurity GRC · CISSP, PMP</small></span></a>
  <div class="scroll">
-  <a href="#services">Services</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+  <a href="#services">Services</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a class="hire" href="#contact">Contact</a>
  </div>
 </div></nav>
 
-<header class="band hero"><div class="wrap">
+<header class="band hero" id="top"><div class="wrap">
  <div>
   <div class="creds">CISSP · PMP · Archer Certified Specialist</div>
   <h1>Security controls that hold up under audit.</h1>
@@ -226,8 +234,8 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute)}
   <h2>Let's talk about your controls.</h2>
   <p>Open to full-time roles and focused engagements in security GRC, technology risk, IT compliance and cloud identity. Based in New York, NY.</p>
  </div>
- <div>
-  <a class="mail" href="mailto:ashraf.talukder996@hotmail.com">ashraf.talukder996@hotmail.com</a><br>
+ <div class="reach">
+  <a class="mail" href="mailto:ashraf.talukder996@hotmail.com">ashraf.talukder996@hotmail.com</a>
   <button class="copy" id="copy" type="button">Copy email</button>
  </div>
 </div></section>
