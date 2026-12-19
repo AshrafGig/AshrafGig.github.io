@@ -17,8 +17,8 @@ html{scroll-padding-top:88px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
-h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:28px}
-h3{font-size:20px;font-stretch:105%;margin-bottom:8px}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:22px}
+h3{font-size:18px;font-stretch:105%;margin-bottom:8px}
 p{margin:0 0 12px;max-width:68ch}
 .band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
@@ -46,8 +46,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(520px circle at var(--mx) var(--my),var(--glow),transparent 65%),radial-gradient(circle at 1px 1px,var(--dot) 1px,transparent 0) 0 0/24px 24px;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .creds{font-weight:700;color:var(--red);font-size:17px;margin-bottom:14px}
-.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.01em;margin-bottom:20px}
-.lede{font-size:clamp(18px,1.6vw,21px);line-height:1.5;margin-bottom:28px}
+.hero h1{font-size:clamp(36px,4.8vw,58px);letter-spacing:-.01em;margin-bottom:20px}
+.lede{font-size:clamp(17px,1.4vw,19px);line-height:1.5;margin-bottom:28px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:700;text-decoration:none;border:2px solid var(--ink);border-radius:4px}
 .btn.p{background:var(--red);border-color:var(--red);color:#fff}
@@ -61,7 +61,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .node{position:absolute;transform:translate(-50%,-50%);min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:22px;background:var(--bg);color:var(--ink);font:700 15px Archivo,sans-serif;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .node:hover{border-color:var(--red)}
 .node[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.cap{margin-top:14px;padding:16px 18px;border-left:4px solid var(--red);background:var(--panel);min-height:96px}
+.cap{margin-top:14px;padding:14px 18px;border-left:4px solid var(--red);background:var(--panel);min-height:72px}
 .cap b{display:block;font-stretch:110%;font-size:17px;margin-bottom:4px}
 .cap span{font-size:15px;color:var(--mute);line-height:1.45}
 @media(prefers-reduced-motion:reduce){.orbit{animation:none}.node,#links line{transition:none}}
@@ -72,7 +72,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .fig{padding:8px 20px 8px 0;border-left:1px solid #333;padding-left:20px}
 .fig:first-child{border-left:0;padding-left:0}
-.fig strong{display:block;font-stretch:115%;font-weight:800;font-size:clamp(40px,5.4vw,68px);line-height:1}
+.fig strong{display:block;font-stretch:115%;font-weight:800;font-size:clamp(34px,4vw,52px);line-height:1}
 .fig strong em{font-style:normal;color:#ff3355}
 .fig span{display:block;margin-top:10px;color:#c9c9c9;font-size:15px;line-height:1.4}
 
@@ -92,7 +92,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .case{background:var(--bg);padding:28px;border-radius:8px;border:1px solid var(--line);transition:transform .2s,border-color .2s,box-shadow .2s;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start}
 .case:hover{transform:translateY(-3px);border-color:var(--red);box-shadow:0 12px 28px -18px #0d132166}
-.case .big{font-stretch:115%;font-weight:800;font-size:clamp(30px,3.4vw,42px);line-height:1;color:var(--red);min-width:4.2ch}
+.case .big{font-stretch:115%;font-weight:800;font-size:clamp(26px,2.6vw,34px);line-height:1;color:var(--red);min-width:4.2ch}
 .case .big small{display:block;font-size:13px;font-stretch:100%;font-weight:600;color:var(--mute);margin-top:6px;line-height:1.3}
 .case p{font-size:16px;margin:0 0 10px}
 .case .where{font-size:14px;color:var(--mute);font-weight:600}
@@ -160,7 +160,7 @@ footer{padding:14px max(5vw,16px);font-size:13px;color:var(--mute);background:va
 <nav aria-label="Sections"><div class="wrap">
  <a class="brand" href="#top"><span class="mono">AT</span><span><b>Ashraf Talukder</b><small>Cybersecurity GRC · CISSP, PMP</small></span></a>
  <div class="scroll">
-  <a href="#services">Services</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a class="hire" href="#contact">Contact</a>
+  <a href="#services">Services</a><a href="#work">Impact</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a class="hire" href="#contact">Contact</a>
  </div>
 </div></nav>
 
@@ -168,10 +168,10 @@ footer{padding:14px max(5vw,16px);font-size:13px;color:var(--mute);background:va
  <div>
   <div class="creds">CISSP · PMP · Archer Certified Specialist</div>
   <h1>Security controls that hold up under audit.</h1>
-  <p class="lede">I'm a cybersecurity governance, risk and compliance professional with 8+ years in IT and security, mostly in regulated financial services. I find control gaps across cloud, identity and enterprise applications, rank them by risk, get owners to fix them, and show leadership the progress.</p>
+  <p class="lede">Cybersecurity GRC professional with 8+ years in regulated financial services. I find control gaps, rank them by risk, and drive them to closure.</p>
   <div class="cta">
    <a class="btn p" href="#contact">Work with me</a>
-   <a class="btn" href="#work">See selected work</a>
+   <a class="btn" href="#work">See my impact</a>
   </div>
  </div>
 
@@ -201,23 +201,23 @@ footer{padding:14px max(5vw,16px);font-size:13px;color:var(--mute);background:va
 </div></section>
 
 <section class="band" id="services"><div class="wrap">
- <h2>What I can help with</h2>
+ <h2>How I help</h2>
  <div class="svc" id="svc"></div>
 </div></section>
 
 <section class="band cases" id="work"><div class="wrap">
- <h2>Selected work</h2>
+ <h2>Impact, by the numbers</h2>
  <div class="cg" id="cases"></div>
 </div></section>
 
 <section class="band" id="experience"><div class="wrap">
- <h2>Experience</h2>
+ <h2>Where I've delivered</h2>
  <div class="tl" id="tl"></div>
 </div></section>
 
 <section class="band cs" id="credentials"><div class="wrap">
  <div>
-  <h2>Credentials</h2>
+  <h2>Certified</h2>
   <div class="rule"></div>
   <div class="cert"><b>CISSP</b><span>Certified Information Systems Security Professional, ISC²</span></div>
   <div class="cert"><b>PMP</b><span>Project Management Professional, PMI</span></div>
@@ -238,8 +238,8 @@ footer{padding:14px max(5vw,16px);font-size:13px;color:var(--mute);background:va
 
 <section class="band contact" id="contact"><div class="wrap">
  <div>
-  <h2>Let's talk about your controls.</h2>
-  <p>Open to full-time roles and focused engagements in security GRC, technology risk, IT compliance and cloud identity. Based in New York, NY.</p>
+  <h2>Let's secure what matters.</h2>
+  <p>Open to GRC, tech risk and cloud identity roles · New York, NY</p>
  </div>
  <div class="reach">
   <a class="mail" href="mailto:ashraf.talukder996@hotmail.com">ashraf.talukder996@hotmail.com</a>
@@ -254,22 +254,22 @@ footer{padding:14px max(5vw,16px);font-size:13px;color:var(--mute);background:va
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const services=[
- ['Security GRC & control testing','Design and run control tests against NIST CSF, ISO 27001, SOX ITGCs, SOC 2 and PCI DSS, then document exceptions, conclusions and remediation roadmaps.'],
- ['Identity & access governance','Plan and run user access reviews, and assess IAM, MFA, SSO, RBAC and least-privilege settings across Azure AD / Entra ID, AWS IAM and Active Directory.'],
- ['Cloud security assessments','Review AWS and Azure configuration for IAM, encryption and logging against policy and framework requirements, and validate evidence for cloud migrations.'],
- ['Audit readiness & support','Prepare test scripts, evidence and SOPs; run walkthroughs with distributed teams; and coordinate internal and third-party audits through to closure.'],
- ['Issue & remediation management','Rank control gaps by risk, assign owners and escalation paths, and track every vulnerability or finding to closure, including incident follow-up.'],
- ['Risk reporting & AI-assisted review','Build Power BI and Excel reporting for leadership, set up GRC workflows in RSA Archer, and use AI agents to speed up evidence review and gap analysis.']
+ ['GRC & control testing','Test controls against NIST, ISO 27001, SOX, SOC 2 and PCI DSS.'],
+ ['Access governance','Run access reviews and harden IAM, MFA and SSO.'],
+ ['Cloud security reviews','Check AWS and Azure IAM, encryption and logging.'],
+ ['Audit readiness','Evidence, test scripts and walkthroughs, ready for auditors.'],
+ ['Remediation tracking','Risk-rank gaps, assign owners, close them out.'],
+ ['Risk reporting & AI','Power BI dashboards and AI-assisted evidence review.']
 ];
 document.getElementById('svc').innerHTML=services.map(([t,d],i)=>`<article><span class="n">${String(i+1)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join('');
 
 const cases=[
- ['AI','agent','AI agent for control evidence review','Built and use an AI agent that reviews control evidence, runs gap analysis and checks remediation action plans, so reviews start from a first pass instead of a blank page.','Fiserv'],
- ['100%','compliance','Quarterly IAM access review program','Planned and led quarterly user access reviews with every business division, reaching 100% compliance in access management.','Fiserv'],
- ['1,500+','apps','Risk-ranked governance at scale','Analyze audit data across 1,500+ applications to spot exceptions and trends, and turn it into Power BI reports and Excel models for senior leadership.','Fiserv'],
- ['500+','hires','Acquisition technology integration','Point of contact for technology integration of several acquired organizations, onboarding 500+ new hires onto Infosys systems.','Infosys'],
- ['GRC','workflows','RSA Archer implementation','Implemented Archer workflows for control tracking, remediation, exception handling and governance reporting.','Infosys'],
- ['400+','devices','Windows 10 upgrade with HIPAA encryption','Led the Windows 8.1 to 10 upgrade for 400+ devices using MDT imaging, trained users, and verified 100% BitLocker encryption compliance for HIPAA.','Independence Care System']
+ ['AI','agent','AI evidence reviewer','Built an AI agent that reviews control evidence and remediation plans.','Fiserv'],
+ ['100%','compliance','Access reviews that pass','Quarterly IAM reviews across every business division.','Fiserv'],
+ ['1,500+','apps','Governance at scale','Risk-ranked findings and leadership dashboards across 1,500+ apps.','Fiserv'],
+ ['500+','hires','Acquisition integration','Led technology onboarding for several acquired companies.','Infosys'],
+ ['GRC','workflows','RSA Archer rollout','Workflows for controls, remediation and exceptions.','Infosys'],
+ ['400+','devices','Windows 10 + HIPAA','Upgraded 400+ devices with 100% BitLocker compliance.','Independence Care System']
 ];
 document.getElementById('cases').innerHTML=cases.map(([b,s,t,d,w])=>`<article class="case"><div class="big">${esc(b)}<small>${esc(s)}</small></div><div><h3>${esc(t)}</h3><p>${esc(d)}</p><div class="where">${esc(w)}</div></div></article>`).join('');
 
@@ -278,24 +278,17 @@ const t0=2016*12+8, t1=2026*12+11, span=t1-t0;
 const m=(y,mo)=>y*12+mo-1;
 const jobs=[
  ['Senior Information Security Professional II','Fiserv, Inc.','Berkeley Heights, NJ','May 2023 – Present',m(2023,5),t1,[
-  'Lead security governance and issue management for 1,500+ applications in a regulated financial-services company, ranking control gaps by risk.',
-  'Test IT general controls over change management, and tested evidence for a cloud migration.',
-  'Coordinate incident follow-up with security, infrastructure, legal, audit and business teams.',
-  'Coach junior analysts on documentation, risk assessments and remediation tracking.']],
+  'Security governance for 1,500+ applications, ranked by risk.',
+  'ITGC and cloud-migration control testing; incident follow-up.']],
  ['Sr. Security Engineer, IT Ops','Zeta Global','New York, NY','Jan 2021 – May 2023',m(2021,1),m(2023,5),[
-  'Reviewed AWS and Azure IAM, encryption and logging settings against policy and framework requirements.',
-  'Tested control design and operating effectiveness for ISO 27001 and SOC 2.',
-  'Administered Microsoft 365, MFA and SSO; managed endpoints with Intune, Autopilot and SCCM.',
-  'Built leadership reporting on open findings and remediation progress.']],
+  'AWS and Azure configuration reviews; ISO 27001 and SOC 2 testing.',
+  'Microsoft 365, MFA, SSO and endpoint management.']],
  ['Tech Lead, IT Infra Security','Infosys','New York, NY','Oct 2018 – Dec 2020',m(2018,10),m(2021,1),[
-  'Ran security assurance engagements for regulated clients against NIST CSF, ISO 27001 and SOX.',
-  'Worked with Internal Audit and global security teams on SOC 2 and ISO 27000 criteria for NY, NJ and PA offices.',
-  'Took part in vulnerability assessments and security audits; analyzed network alerts and deployed security agents.',
-  'Provided 24/7 support to North America C-level employees across Office 365, AD, Azure AD, SCCM and Citrix.']],
+  'Security assurance for regulated clients: NIST CSF, ISO 27001, SOX.',
+  'Vulnerability assessments, audits and RSA Archer workflows.']],
  ['IT Support Analyst L2, Service Desk','Independence Care System','New York, NY','Sep 2016 – Sep 2018',m(2016,9),m(2018,10),[
-  'Supported 1,600+ internal and external users at L1 and L2.',
-  'Managed AD accounts, Group Policy, Exchange and RSA tokens.',
-  'Migrated data from Symantec to Commvault media servers with integrity intact.']]
+  'Supported 1,600+ users across AD, Exchange and Group Policy.',
+  'Led a 400-device Windows 10 upgrade.']]
 ];
 const pct=v=>((v-t0)/span*100).toFixed(2);
 const years=[2017,2019,2021,2023,2025];
@@ -314,12 +307,12 @@ document.getElementById('skills').innerHTML=skills.map(([k,v])=>`<div class="sk"
 
 
 const fw=[
- ['NIST CSF','Risk assessments and gap analyses against NIST CSF for regulated clients at Infosys, and control mapping across cloud and infrastructure.'],
- ['ISO 27001','Tested control design and operating effectiveness at Zeta Global, and supported ISO 27000 criteria for NY, NJ and PA offices.'],
- ['SOX ITGC','Test IT general controls over change management at Fiserv, documenting exceptions, conclusions and remediation.'],
- ['SOC 2','Prepared test scripts and audit evidence, and worked with Internal Audit to meet SOC 2 requirements.'],
- ['PCI DSS','Control testing for a regulated financial-services company covering 1,500+ applications.'],
- ['IAM & cloud','Quarterly access reviews with 100% compliance; AWS and Azure IAM, encryption and logging reviews.']
+ ['NIST CSF','Gap analyses for regulated clients at Infosys.'],
+ ['ISO 27001','Control effectiveness testing at Zeta Global.'],
+ ['SOX ITGC','Change-management control testing at Fiserv.'],
+ ['SOC 2','Audit evidence and test scripts with Internal Audit.'],
+ ['PCI DSS','Control testing across 1,500+ financial apps.'],
+ ['IAM & cloud','Access reviews at 100% compliance; AWS and Azure.']
 ];
 const nodes=document.getElementById('nodes'),links=document.getElementById('links');
 const pos=fw.map((f,i)=>{const a=(-90+i*60)*Math.PI/180;return[200+150*Math.cos(a),200+150*Math.sin(a)]});
